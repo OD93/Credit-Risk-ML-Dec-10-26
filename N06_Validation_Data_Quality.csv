@@ -1,0 +1,10 @@
+Check,Result
+Original training rows,45528
+Duplicate customer IDs,0
+Duplicate complete records,0
+Missing values in processed training data,0
+Missing values in processed validation data,0
+Unexpected target values,0
+Training and validation columns match,True
+Infinite values in training data,0
+Infinite values in validation data,0

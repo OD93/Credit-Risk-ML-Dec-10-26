@@ -1,0 +1,4 @@
+Scenario,Probability_Weight,PD_Multiplier,LGD_Multiplier
+Optimistic,0.2,0.8,0.9
+Baseline,0.5,1.0,1.0
+Adverse,0.3,1.5,1.2

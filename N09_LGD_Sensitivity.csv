@@ -1,0 +1,5 @@
+Scenario,LGD_Multiplier,Discounted_ECL_Lakhs,Change_Percentage
+Baseline,1.0,142.33519530053164,0.0
+Moderate Stress,1.1,156.56871483058484,10.000000000000032
+Severe Stress,1.25,177.91899412566454,25.0
+Extreme Stress,1.5,213.50279295079744,50.0

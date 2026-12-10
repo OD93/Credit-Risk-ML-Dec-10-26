@@ -1,0 +1,34 @@
+Feature,Bin,Good,Bad,Total
+net_yearly_income,"(27170.609, 115821.252]",6689,596,7285
+net_yearly_income,"(115821.252, 153317.034]",6634,650,7284
+net_yearly_income,"(153317.034, 197152.218]",6638,646,7284
+net_yearly_income,"(197152.218, 259822.91]",6688,596,7284
+net_yearly_income,"(259822.91, 140759012.73]",6815,470,7285
+no_of_days_employed,"(1.999, 751.0]",6385,833,7218
+no_of_days_employed,"(751.0, 1615.0]",6470,733,7203
+no_of_days_employed,"(1615.0, 3085.0]",6613,593,7206
+no_of_days_employed,"(3085.0, 9174.8]",6802,406,7208
+no_of_days_employed,"(9174.8, 365252.0]",6849,360,7209
+no_of_days_employed,Missing,345,33,378
+yearly_debt_payments,"(3230.669, 17199.358]",6778,491,7269
+yearly_debt_payments,"(17199.358, 25462.746]",6633,635,7268
+yearly_debt_payments,"(25462.746, 32961.556]",6627,642,7269
+yearly_debt_payments,"(32961.556, 44088.504]",6581,687,7268
+yearly_debt_payments,"(44088.504, 328112.86]",6773,496,7269
+yearly_debt_payments,Missing,72,7,79
+credit_limit,"(4003.1389999999997, 21510.738]",6688,597,7285
+credit_limit,"(21510.738, 30703.832]",6678,606,7284
+credit_limit,"(30703.832, 41783.456]",6673,611,7284
+credit_limit,"(41783.456, 58937.63]",6639,645,7284
+credit_limit,"(58937.63, 31129970.49]",6786,499,7285
+credit_limit_used(%),"(-0.001, 21.0]",7429,0,7429
+credit_limit_used(%),"(21.0, 43.0]",7420,0,7420
+credit_limit_used(%),"(43.0, 65.0]",7298,0,7298
+credit_limit_used(%),"(65.0, 83.0]",5954,1376,7330
+credit_limit_used(%),"(83.0, 99.0]",5363,1582,6945
+credit_score,"(499.999, 689.0]",4569,2822,7391
+credit_score,"(689.0, 752.0]",7064,135,7199
+credit_score,"(752.0, 818.0]",7334,0,7334
+credit_score,"(818.0, 883.0]",7251,0,7251
+credit_score,"(883.0, 949.0]",7240,0,7240
+credit_score,Missing,6,1,7

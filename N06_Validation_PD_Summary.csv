@@ -1,0 +1,6 @@
+Metric,Value
+Minimum predicted PD,4.524243957468416e-06
+Maximum predicted PD,0.9999502259901337
+Average predicted PD,0.08102504642120693
+Actual default rate,0.08115528223149572
+Predicted defaults at 0.5 threshold,566.0

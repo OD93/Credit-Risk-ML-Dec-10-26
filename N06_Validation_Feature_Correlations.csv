@@ -1,0 +1,35 @@
+Feature,Target Correlation
+default_in_last_6months,0.7760647565700611
+prev_defaults,0.7683830280409826
+credit_score,-0.5411063673347422
+credit_limit_used(%),0.326386514168354
+gender_M,0.057656560809013546
+no_of_days_employed,-0.049499835070241076
+occupation_type_Unknown,-0.0436484231784706
+occupation_type_Laborers,0.042146220680701015
+migrant_worker,0.03299663296256243
+occupation_type_Drivers,0.03296123742996315
+occupation_type_Low-skill Laborers,0.025257809856683817
+occupation_type_Core staff,-0.023650099292369643
+no_of_children,0.02128670068186703
+occupation_type_Cooking staff,0.020904348857770542
+occupation_type_Sales staff,0.019989403670666265
+owns_car_Y,-0.019489269503664485
+occupation_type_High skill tech staff,-0.015358251417943856
+occupation_type_Managers,-0.014471046147204765
+credit_limit,0.014144464758144218
+net_yearly_income,0.013466742117300399
+yearly_debt_payments,-0.010276962961997801
+occupation_type_Security staff,0.009805092458469304
+total_family_members,0.009401115097548738
+occupation_type_IT staff,-0.008029776351860427
+occupation_type_Secretaries,-0.007084401374593751
+occupation_type_Cleaning staff,0.006678003318437135
+occupation_type_Realty agents,0.005642961602852048
+age,-0.004197559175037702
+occupation_type_Private service staff,-0.0023814208075550454
+occupation_type_HR staff,0.0017170742996714392
+gender_XNA,-0.0015578808042157563
+occupation_type_Medicine staff,-0.00121808246947701
+occupation_type_Waiters/barmen staff,0.0010220444182289855
+owns_house_Y,0.0005603710684897301
