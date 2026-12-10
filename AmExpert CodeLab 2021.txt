@@ -1,0 +1,7 @@
+
+
+
+Credit card default risk is the chance that companies or individuals will not be able to return the money lent on time.
+
+https://www.kaggle.com/datasets/pradip11/amexpert-codelab-2021
+
