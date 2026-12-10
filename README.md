@@ -587,6 +587,6 @@ The project brings together practical Python programming, statistical analysis, 
 
 ---
 
-**Author:** [Krishna K. Jena] OD93  
+**Author:** Krishna K. Jena / OD93  
 **Project:** Credit Risk Modelling & Machine Learning  
 **Date:** December 10, 2026
